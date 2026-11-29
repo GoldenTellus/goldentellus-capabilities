@@ -1,0 +1,10 @@
+pack_id: "snao-community-2026-11"
+schema: "snao.knowledge-pack/1"
+protocol_version: 2
+generated_at: "2026-11-29T08:42:28.920Z"
+license: "CC-BY-4.0"
+entries: 4
+max_k: null
+single_source: false
+counts:
+  capabilities: 4
