@@ -1,0 +1,54 @@
+{
+  "schema": "snao.knowledge-pack.entries/1",
+  "pack_id": "snao-community-2026-11",
+  "entries": [
+    {
+      "entry_id": "sha256:451fe5e777702be21c097e4910047f4c",
+      "category": "capabilities",
+      "payload": {
+        "question": "model-profile-default",
+        "answer": "model_profile · v1.0.0"
+      },
+      "tags": [],
+      "confidence": 100,
+      "source": "capability_catalog",
+      "k": null
+    },
+    {
+      "entry_id": "sha256:69c9b9057e28199bacfaf11dc2b84648",
+      "category": "capabilities",
+      "payload": {
+        "question": "skill-doc-summary",
+        "answer": "skill · v1.0.0"
+      },
+      "tags": [],
+      "confidence": 100,
+      "source": "capability_catalog",
+      "k": null
+    },
+    {
+      "entry_id": "sha256:7198fcd44c944db048bcfbf599378adf",
+      "category": "capabilities",
+      "payload": {
+        "question": "tool-salesforce",
+        "answer": "tool · v1.0.0"
+      },
+      "tags": [],
+      "confidence": 100,
+      "source": "capability_catalog",
+      "k": null
+    },
+    {
+      "entry_id": "sha256:86a21d966b031da4562e3f0a9bf7ca82",
+      "category": "capabilities",
+      "payload": {
+        "question": "knowledge-pack-core",
+        "answer": "knowledge_pack · v2026.11.0"
+      },
+      "tags": [],
+      "confidence": 100,
+      "source": "capability_catalog",
+      "k": null
+    }
+  ]
+}
